@@ -5,3 +5,6 @@ Free & Open Source Trading Tools
 
 The Catboy Standard
 * [Whitepaper](the-catboy-standard.md) <sub>Warning: Contains Shitpost</sub>
+
+Minecraft Server
+* [Project Art3mis](instructions.md) Agentic Minecraft Experiment
